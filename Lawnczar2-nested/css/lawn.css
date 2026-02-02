@@ -1,0 +1,145 @@
+html { height: 100% }
+body { height: 100%; margin: 0; padding: 0; overflow:hidden; }
+#map_canvas { height:100%; width:100%; z-index: 1; }
+form.zipform
+{
+position:relative;
+margin: 0px auto;
+top:0px;
+left:0px;
+width:350px;
+height:200px;
+font-family: Tahoma, Geneva, sans-serif;
+font-size: 14px;
+font-style: italic;
+line-height: 24px;
+font-weight: bold;
+color:#fff;
+text-decoration: none;
+padding:10px;
+z-index:12;
+}
+
+form.zipform input[type="button"]:hover
+{
+background:#fff;
+color:#CCF600;
+}
+form.zipform input[type="button"]:focus
+{
+border: 1px solid #09C;
+}
+form.zipform input[type="button"]
+{
+font-weight: bold;
+font-size: 16px;
+width:100px;
+position:absolute;
+right:3.5em;
+bottom:2em;
+background:#CCF600;
+color:#fff;
+font-family: Tahoma, Geneva, sans-serif;
+height:40px;
+-webkit-border-radius: 15px;
+-moz-border-radius: 15px;
+border-radius: 15px;
+border: 1px solid #09C;
+}
+form.zipform input[type="text"]
+{
+font-size: 24px;
+}
+form.zipform input
+{
+height: 25px;
+display:block;
+border: 1px solid #09C;
+width:300px;
+height:40px;
+-webkit-border-radius: 5px;
+-moz-border-radius: 5px;
+border-radius: 5px;
+-webkit-box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.3);
+-moz-box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.3);
+box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.3);
+}
+div.zipdiv
+{
+background-color:#FF7400;
+position:absolute;
+top:0px;
+left:0px;
+width:100%;
+height:200px;
+margin-top:75px;
+z-index:10;
+display:block;
+border: 1px solid #09C;
+border: inset 1px solid #09C;
+-webkit-box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.3);
+-moz-box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.3);
+box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.3);
+/*-webkit-border-radius: 5px;
+-moz-border-radius: 5px;
+border-radius: 5px;*/
+}
+div.lucidlay
+{
+position:absolute;
+top:0px;
+left:0px;
+margin:0px;
+padding:0px;
+z-index:6;
+height:100%;
+width:100%;
+display:block;
+background-color:black;
+opacity: .7;
+overflow: hidden;
+}
+#canvas{
+position:absolute;
+display:none;
+z-index:10;
+
+}
+div.ctrcvs{
+position:absolute;
+left:0px;
+top:0px;
+padding:0px;
+z-index:1;
+margin:0;
+
+border:2px solid #FF7400;
+}
+
+div.itinerary
+{
+position:absolute;
+right:0px;
+bottom:0px;
+padding:0px;
+z-index:11;
+margin:0;
+border:2px solid #FF7400;
+display:none;
+}
+button.btnroute
+{
+display:none;
+}
+div.logreg
+{
+position:absolute;
+display:none;
+z-index:8;
+}
+div.signlog
+{
+position:absolute;
+display:none;
+z-index:8;
+}
